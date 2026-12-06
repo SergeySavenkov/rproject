@@ -174,7 +174,7 @@ function Navbar() {
             <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-amber-500 rounded-lg flex items-center justify-center">
               <Wrench className="w-5 h-5 text-white" />
             </div>
-            <span className="font-heading text-xl md:text-2xl font-bold tracking-wide">ТЕХЦЕНТР</span>
+            <span className="font-heading text-xl md:text-2xl font-bold tracking-wide">PROJECT R</span>
           </a>
 
           {/* Desktop nav */}
@@ -251,7 +251,7 @@ function HeroSection() {
           <h1 className="font-heading text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-6">
             ПРОФЕССИОНАЛЬНЫЙ
             <br />
-            <span className="gradient-text">ТЕХЦЕНТР</span>
+            <span className="gradient-text">PROJECT R</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mb-8 leading-relaxed">
@@ -612,10 +612,10 @@ function Footer() {
             <div className="w-8 h-8 bg-gradient-to-br from-orange-500 to-amber-500 rounded-lg flex items-center justify-center">
               <Wrench className="w-4 h-4 text-white" />
             </div>
-            <span className="font-heading text-lg font-bold">ТЕХЦЕНТР</span>
+            <span className="font-heading text-lg font-bold">PROJECT R</span>
           </div>
           <p className="text-sm text-gray-500">
-            © 2026 ТехЦентр. Все права защищены.
+            © 2026 Project R. Все права защищены.
           </p>
           <div className="flex items-center gap-4">
             <a href="#" className="text-gray-500 hover:text-orange-400 transition-colors">

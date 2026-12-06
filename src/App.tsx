@@ -184,7 +184,7 @@ function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a href="tel:+70000000000" className="px-5 py-2.5 bg-gradient-to-r from-orange-500 to-amber-500 text-white text-sm font-semibold rounded-lg hover:from-orange-600 hover:to-amber-600 transition-all">
+            <a href="tel:+79264001030" className="px-5 py-2.5 bg-gradient-to-r from-orange-500 to-amber-500 text-white text-sm font-semibold rounded-lg hover:from-orange-600 hover:to-amber-600 transition-all">
               Позвонить
             </a>
           </div>
@@ -211,7 +211,7 @@ function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <a href="tel:+70000000000" className="block text-center px-5 py-3 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-semibold rounded-lg mt-4">
+              <a href="tel:+79264001030" className="block text-center px-5 py-3 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-semibold rounded-lg mt-4">
                 Позвонить
               </a>
             </div>
@@ -248,11 +248,13 @@ function HeroSection() {
             <span className="text-orange-400 text-sm font-medium">VAG • BMW • Mercedes-Benz</span>
           </div>
 
-          <h1 className="font-heading text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-6">
-            ПРОФЕССИОНАЛЬНЫЙ
-            <br />
-            <span className="gradient-text">PROJECT R</span>
+          <h1 className="font-heading text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-4">
+            <span className="gradient-text">ПРОФЕССИОНАЛЬНЫЙ PROJECT R</span>
           </h1>
+
+          <p className="text-xl sm:text-2xl text-orange-400/80 font-medium mb-6">
+            Профессиональный техцентр
+          </p>
 
           <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mb-8 leading-relaxed">
             Чип-тюнинг, ремонт двигателей, выхлопные системы, обслуживание подвески и тормозов. 
@@ -540,7 +542,7 @@ function ContactsSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
           <motion.a
-            href="tel:+70000000000"
+            href="tel:+79264001030"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -551,7 +553,7 @@ function ContactsSection() {
               <Phone className="w-6 h-6" />
             </div>
             <h3 className="font-heading text-lg font-bold text-white mb-2">Телефон</h3>
-            <p className="text-gray-400">+7 (000) 000-00-00</p>
+            <p className="text-gray-400">+7 (926) 400-10-30</p>
           </motion.a>
 
           <motion.a
@@ -593,10 +595,29 @@ function ContactsSection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-12 text-center"
         >
-          <a href="tel:+70000000000" className="inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-amber-600 transition-all shadow-lg shadow-orange-500/25 animate-pulse-glow">
+          <a href="tel:+79264001030" className="inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-amber-600 transition-all shadow-lg shadow-orange-500/25 animate-pulse-glow">
             <Phone className="w-6 h-6" />
             Записаться на сервис
           </a>
+        </motion.div>
+
+        {/* Yandex Map */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+          className="mt-16 rounded-2xl overflow-hidden border border-dark-border"
+        >
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?ll=37.770762%2C55.926883&z=17&l=map&pt=37.770762,55.926883,pm2rdm"
+            width="100%"
+            height="400"
+            style={{ border: 0, filter: 'invert(0.9) hue-rotate(180deg) saturate(0.5) brightness(0.8)' }}
+            allowFullScreen
+            loading="lazy"
+            title="Project R на карте"
+          ></iframe>
         </motion.div>
       </div>
     </section>

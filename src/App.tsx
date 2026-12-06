@@ -249,7 +249,7 @@ function HeroSection() {
           </div>
 
           <h1 className="font-heading text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-4">
-            <span className="gradient-text">ПРОФЕССИОНАЛЬНЫЙ PROJECT R</span>
+            <span className="gradient-text">PROJECT R</span>
           </h1>
 
           <p className="text-xl sm:text-2xl text-orange-400/80 font-medium mb-6">
@@ -568,7 +568,7 @@ function ContactsSection() {
               <MapPin className="w-6 h-6" />
             </div>
             <h3 className="font-heading text-lg font-bold text-white mb-2">Адрес</h3>
-            <p className="text-gray-400">г. Москва</p>
+            <p className="text-gray-400">г. Мытищи</p>
           </motion.a>
 
           <motion.a
@@ -583,7 +583,7 @@ function ContactsSection() {
               <Clock className="w-6 h-6" />
             </div>
             <h3 className="font-heading text-lg font-bold text-white mb-2">Режим работы</h3>
-            <p className="text-gray-400">Пн-Сб: 9:00 — 20:00</p>
+            <p className="text-gray-400">Ежедневно: 10:00 — 20:00</p>
           </motion.a>
         </div>
 
@@ -610,7 +610,7 @@ function ContactsSection() {
           className="mt-16 rounded-2xl overflow-hidden border border-dark-border"
         >
           <iframe
-            src="https://yandex.ru/map-widget/v1/?ll=37.770762%2C55.926883&z=17&l=map&pt=37.770762,55.926883,pm2rdm"
+            src="https://yandex.ru/map-widget/v1/?oid=210436203906&ll=37.770984%2C55.926528&z=18&l=map&pt=37.770984,55.926528,pm2rdm"
             width="100%"
             height="400"
             style={{ border: 0, filter: 'invert(0.9) hue-rotate(180deg) saturate(0.5) brightness(0.8)' }}

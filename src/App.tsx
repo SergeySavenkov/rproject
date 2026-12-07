@@ -148,7 +148,42 @@ const advantages = [
   { icon: <Star className="w-8 h-8" />, title: 'Опыт', description: 'Специализация на премиальных марках' },
   { icon: <Wrench className="w-8 h-8" />, title: 'Профессионализм', description: 'Сложные работы — наша специализация' },
 ];
-
+function Logo({ idPrefix, className = "w-10 h-10" }) {
+  return (
+    <svg className={className} viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id={`${idPrefix}-metal`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#e8e4e0"/>
+          <stop offset="30%" stopColor="#a8a4a0"/>
+          <stop offset="55%" stopColor="#585450"/>
+          <stop offset="80%" stopColor="#888480"/>
+          <stop offset="100%" stopColor="#383430"/>
+        </linearGradient>
+        <linearGradient id={`${idPrefix}-gold`} x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#fbbf24"/>
+          <stop offset="100%" stopColor="#f59e0b"/>
+        </linearGradient>
+        <filter id={`${idPrefix}-glow`} x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="1.5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      {/* верхняя пластина с чашей */}
+      <path d="M10 16 L60 16 Q84 16 84 40 Q84 56 64 56 L44 56 L44 44 L62 44 Q70 44 70 38 Q70 32 62 32 L10 32 Z"
+            fill={`url(#${idPrefix}-metal)`} stroke="#000" strokeOpacity="0.3"/>
+      {/* нижняя диагональная ножка */}
+      <path d="M44 50 L62 50 L86 92 L66 92 Z"
+            fill={`url(#${idPrefix}-metal)`} stroke="#000" strokeOpacity="0.3"/>
+      {/* левая диагональная полоса */}
+      <path d="M14 50 L30 50 L52 92 L36 92 Z"
+            fill={`url(#${idPrefix}-metal)`} stroke="#000" strokeOpacity="0.3"/>
+      {/* светящиеся линии */}
+      <line x1="14" y1="24" x2="60" y2="24" stroke={`url(#${idPrefix}-gold)`} strokeWidth="2.5" filter={`url(#${idPrefix}-glow)`}/>
+      <line x1="14" y1="48" x2="40" y2="48" stroke={`url(#${idPrefix}-gold)`} strokeWidth="2" filter={`url(#${idPrefix}-glow)`}/>
+      <line x1="34" y1="56" x2="50" y2="86" stroke={`url(#${idPrefix}-gold)`} strokeWidth="1.8" filter={`url(#${idPrefix}-glow)`}/>
+    </svg>
+  );
+}
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -172,7 +207,7 @@ function Navbar() {
         <div className="flex items-center justify-between h-16 md:h-20">
           <a href="#" className="flex items-center gap-2">
             <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-amber-500 rounded-lg flex items-center justify-center">
-              <Wrench className="w-5 h-5 text-white" />
+              <Logo idPrefix="nav" className="w-10 h-10 md:w-11 md:h-11"/>
             </div>
             <span className="font-heading text-xl md:text-2xl font-bold tracking-wide">PROJECT R</span>
           </a>
@@ -631,7 +666,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 bg-gradient-to-br from-orange-500 to-amber-500 rounded-lg flex items-center justify-center">
-              <Wrench className="w-4 h-4 text-white" />
+              <Logo idPrefix="footer" className="w-8 h-8"/>
             </div>
             <span className="font-heading text-lg font-bold">PROJECT R</span>
           </div>
